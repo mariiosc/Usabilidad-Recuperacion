@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.miapp.recuperacionusabilidad.PrimaryController">
+
+   
+    <left>
+        <VBox spacing="10" style="-fx-background-color: #34495e;">
+
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <Button text="Concepto" onAction="#mostrarConcepto" maxWidth="Infinity"/>
+            <Button text="Características" onAction="#mostrarCaracteristicas" maxWidth="Infinity"/>
+            <Button text="Atributos" onAction="#mostrarAtributos" maxWidth="Infinity"/>
+            <Button text="Normas ISO" onAction="#mostrarNormas" maxWidth="Infinity"/>
+            <Button text="Métricas" onAction="#mostrarMetricas" maxWidth="Infinity"/>
+            <Button text="Pruebas" onAction="#mostrarPruebas" maxWidth="Infinity"/>
+            <Button text="Diseño UI" onAction="#mostrarDiseno" maxWidth="Infinity"/>
+            <Button text="Salir" onAction="#salir" maxWidth="Infinity"/>
+
+        </VBox>
+    </left>
+
+   
+    <center>
+        <TextArea fx:id="areaContenido"
+                  wrapText="true"
+                  editable="false"
+                  style="-fx-font-size: 15px;"
+                  BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+        </TextArea>
+    </center>
+
+</BorderPane>
